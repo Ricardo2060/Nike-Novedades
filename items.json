@@ -382,29 +382,5 @@
   "summary": "",
   "published": "",
   "category": "General"
- },
- {
-  "source": "Nike Magazine (about.nike.com)",
-  "platform": "Magazine",
-  "priority": 1,
-  "image": "https://nmp.about.nike.com/about/prod/b26fc5d5-9897-42e4-a187-3d0c55841348/ask-a-sports-scientist-marathon-shoes-3000x2000.png?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjI1MCwid2lkdGgiOjMwMDAsImhlaWdodCI6MTY4OH0sInJlc2l6ZSI6eyJ3aWR0aCI6OTAwfX19&s=25a1c30dba1dc012f5f5c8995a27bb7e0eb0dfd13bfa898c69eaf7d8cee08b9a",
-  "date": "2026-10-29",
-  "date_real": true,
-  "title": "Ask a Sport Scientist: What Shoe Should I Race In?",
-  "link": "https://about.nike.com/en/magazine/what-shoe-should-i-race-in",
-  "summary": "",
-  "category": "Producto"
- },
- {
-  "source": "YouTube · Nike Basketball",
-  "platform": "YouTube",
-  "priority": 2,
-  "image": "https://i1.ytimg.com/vi/prcBsll0oAM/hqdefault.jpg",
-  "date": "2026-10-29",
-  "title": "How refreshing. A 57-year thirst has been quenched.",
-  "link": "https://www.youtube.com/shorts/prcBsll0oAM",
-  "summary": "The Milwaukee Brewers are World Series Champions.",
-  "published": "",
-  "category": "Atletas"
  }
 ]
