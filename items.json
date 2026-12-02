@@ -39,6 +39,18 @@
   "source": "Nike News (about.nike.com)",
   "platform": "Newsroom",
   "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/f4d6e4c5-4636-4df4-bb09-f35353dad05c/nike-x-michigan-state-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjoxNjIwLCJoZWlnaHQiOjEwODB9LCJyZXNpemUiOnsid2lkdGgiOjM4NDB9fX0%3D&s=32db131f3bbbd3c4d54aaab24742cf7cb24a3452d3e8521c2766162ff63859ea",
+  "date": "2026-11-23",
+  "date_real": true,
+  "title": "November 23, 2026 Nike and Michigan State Announce Eight-Year Extension of Longtime Partnership",
+  "link": "https://about.nike.com/en/newsroom/releases/nike-and-michigan-state-announce-eight-year-extension-of-longtime-partnership",
+  "summary": "",
+  "category": "Colaboraciones"
+ },
+ {
+  "source": "Nike News (about.nike.com)",
+  "platform": "Newsroom",
+  "priority": 1,
   "image": "",
   "date": "2026-11-23",
   "date_real": true,
@@ -46,18 +58,6 @@
   "link": "https://about.nike.com/en/newsroom/releases/nike-signs-two-time-world-champion-diana-flores-growing-its-flag-football-roster",
   "summary": "",
   "category": "Atletas"
- },
- {
-  "source": "Nike News (about.nike.com)",
-  "platform": "Newsroom",
-  "priority": 1,
-  "image": "https://nmp.about.nike.com/about/prod/f4d6e4c5-4636-4df4-bb09-f35353dad05c/nike-x-michigan-state-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjoxNjIwLCJoZWlnaHQiOjEwODB9LCJyZXNpemUiOnsid2lkdGgiOjM4NDB9fX0%3D&s=32db131f3bbbd3c4d54aaab24742cf7cb24a3452d3e8521c2766162ff63859ea",
-  "date": "2026-11-23",
-  "date_real": true,
-  "title": "Nike and Michigan State Announce Eight-Year Extension of Longtime Partnership",
-  "link": "https://about.nike.com/en/newsroom/releases/nike-and-michigan-state-announce-eight-year-extension-of-longtime-partnership",
-  "summary": "",
-  "category": "Colaboraciones"
  },
  {
   "source": "Nike Magazine (about.nike.com)",
@@ -89,7 +89,7 @@
   "priority": 1,
   "image": "",
   "date": "2026-11-19",
-  "title": "Nike and Formula 1 Join Forces in Long-Term Global Partnership",
+  "title": "November 19, 2026 Nike and Formula 1 Join Forces in Long-Term Global Partnership",
   "link": "https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership",
   "summary": "",
   "published": "",
