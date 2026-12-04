@@ -3,6 +3,30 @@
   "source": "Nike News (about.nike.com)",
   "platform": "Newsroom",
   "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/5c7d3737-d5f8-4892-bb40-a7ec70901f51/nike-brasil-special-edition-kit-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzJ9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=0c5e20f7b8bc72cf1dadd3c823f926e35688056077f21b5d9c79232786ecf4c9",
+  "date": "2026-12-03",
+  "date_real": true,
+  "title": "Brasil Women’s National Team Brings a New Look to the Pitch With White, Special Edition Nike Kits",
+  "link": "https://about.nike.com/en/newsroom/releases/brasil-womens-national-team-brings-a-new-look-to-the-pitch-with-white-special-edition-nike-kits",
+  "summary": "Nike’s Brasil Special Edition jersey offers a canvas for what comes next, creating space for today’s athletes to make their own mark as Brasil prepares to host the greatest tournament in football.",
+  "category": "Producto"
+ },
+ {
+  "source": "YouTube · Nike Basketball",
+  "platform": "YouTube",
+  "priority": 2,
+  "image": "https://i3.ytimg.com/vi/zurD9zQXhek/hqdefault.jpg",
+  "date": "2026-12-03",
+  "date_real": true,
+  "title": "The Chase | Swoosh TC: Provo | Nike",
+  "link": "https://www.youtube.com/watch?v=zurD9zQXhek",
+  "summary": "800M bronze medalist Meghan Hunter, 2x USATF Steeplechase champion Lexy Halladay-Lowry, 2x NCAA champion Carlee Hansen, and Olympic finalist Whittni Orton-Morgan, know what it takes to get to the podium. Now, they’re chasing their biggest one yet.\n\nAt the Swoosh TC Provo hub, our elite distance runn",
+  "category": "Atletas"
+ },
+ {
+  "source": "Nike News (about.nike.com)",
+  "platform": "Newsroom",
+  "priority": 1,
   "image": "https://nmp.about.nike.com/about/prod/d63b56e6-1687-4f69-94ff-4809d28580f7/nike-basketball.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=1baad36a3afb417c10d7f22b7b46fed00f9a59a13a1d2e7e61edf7ad65a7eeda",
   "date": "2026-12-02",
   "date_real": true,
@@ -39,6 +63,18 @@
   "source": "Nike News (about.nike.com)",
   "platform": "Newsroom",
   "priority": 1,
+  "image": "",
+  "date": "2026-11-23",
+  "date_real": true,
+  "title": "November 23, 2026 Nike Signs Two-Time World Champion Diana Flores, Growing Its Flag Football Roster",
+  "link": "https://about.nike.com/en/newsroom/releases/nike-signs-two-time-world-champion-diana-flores-growing-its-flag-football-roster",
+  "summary": "",
+  "category": "Atletas"
+ },
+ {
+  "source": "Nike News (about.nike.com)",
+  "platform": "Newsroom",
+  "priority": 1,
   "image": "https://nmp.about.nike.com/about/prod/f4d6e4c5-4636-4df4-bb09-f35353dad05c/nike-x-michigan-state-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjoxNjIwLCJoZWlnaHQiOjEwODB9LCJyZXNpemUiOnsid2lkdGgiOjM4NDB9fX0%3D&s=32db131f3bbbd3c4d54aaab24742cf7cb24a3452d3e8521c2766162ff63859ea",
   "date": "2026-11-23",
   "date_real": true,
@@ -46,18 +82,6 @@
   "link": "https://about.nike.com/en/newsroom/releases/nike-and-michigan-state-announce-eight-year-extension-of-longtime-partnership",
   "summary": "",
   "category": "Colaboraciones"
- },
- {
-  "source": "Nike News (about.nike.com)",
-  "platform": "Newsroom",
-  "priority": 1,
-  "image": "",
-  "date": "2026-11-23",
-  "date_real": true,
-  "title": "Nike Signs Two-Time World Champion Diana Flores, Growing Its Flag Football Roster",
-  "link": "https://about.nike.com/en/newsroom/releases/nike-signs-two-time-world-champion-diana-flores-growing-its-flag-football-roster",
-  "summary": "",
-  "category": "Atletas"
  },
  {
   "source": "Nike Magazine (about.nike.com)",
@@ -370,17 +394,5 @@
   "link": "https://about.nike.com/en/newsroom/releases/nikeskims-waffle-racer-and-retro-sport-collection-reimagine-classic-sport-style",
   "summary": "",
   "category": "Producto"
- },
- {
-  "source": "YouTube · Nike Basketball",
-  "platform": "YouTube",
-  "priority": 2,
-  "image": "https://i4.ytimg.com/vi/ccIw1ZqT6JY/hqdefault.jpg",
-  "date": "2026-11-03",
-  "title": "Every finisher. Every name. Every time. Congratulations runners, you earned it.",
-  "link": "https://www.youtube.com/shorts/ccIw1ZqT6JY",
-  "summary": "",
-  "published": "",
-  "category": "Atletas"
  }
 ]
