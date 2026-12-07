@@ -1,5 +1,17 @@
 [
  {
+  "source": "Nike Magazine (about.nike.com)",
+  "platform": "Magazine",
+  "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/d75fadeb-9b80-4160-9dfc-17b53fc06ac8/blue-ox-1193-nike-makingofuscfb-jerseys-2560.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjE2Niwid2lkdGgiOjMyMDAsImhlaWdodCI6MTgwMH0sInJlc2l6ZSI6eyJ3aWR0aCI6OTAwfX19&s=160b50e4c32467a697d8e68fe1a434d8e2d532a02febc81fb7c67bda1b0f8add",
+  "date": "2026-12-07",
+  "date_real": true,
+  "title": "Inside the Making of Army's 2026 ‘Ivy Soldier’ Rivalry Uniform",
+  "link": "https://about.nike.com/en/magazine/how-nike-made-ivy-soldiers-uniform-for-army-west-point",
+  "summary": "Authentic military camouflage. Netting and ivy gathered on Nike’s campus. These details and more helped inspire Army’s latest on-field jersey. Here, go behind the design and craftsmanship that brought it to life.",
+  "category": "Producto"
+ },
+ {
   "source": "Nike News (about.nike.com)",
   "platform": "Newsroom",
   "priority": 1,
