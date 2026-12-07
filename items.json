@@ -1,5 +1,29 @@
 [
  {
+  "source": "Nike News (about.nike.com)",
+  "platform": "Newsroom",
+  "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/dc434a79-4236-4410-b0ae-4eb05dfaf22c/nike-x-duke-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjoxNDk5LCJoZWlnaHQiOjk5OX0sInJlc2l6ZSI6eyJ3aWR0aCI6OTAwfX19&s=fcb030d1805114b675d088bbd978a5b5bf3fb8bfddc7b9f36d32c37219dc30ec",
+  "date": "2026-12-07",
+  "date_real": true,
+  "title": "Nike Adds Duke to Its Blue Ribbon Elite NIL Program and Extends University Partnership Through 2037",
+  "link": "https://about.nike.com/en/newsroom/releases/nike-adds-duke-to-its-blue-ribbon-elite-nil-program-and-extends-university-partnership-through-2037",
+  "summary": "Duke University will join Nike’s Blue Ribbon Elite NIL program and establish a new product and innovation partnership with Nike, expanding opportunities for student-athletes through personalized support and increased collaboration.",
+  "category": "Colaboraciones"
+ },
+ {
+  "source": "Nike News (about.nike.com)",
+  "platform": "Newsroom",
+  "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/89486281-b6d3-4474-961c-41ebe4be5398/nike-x-qatar-olympic-committee.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMDAwLCJoZWlnaHQiOjIwMDB9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=0a00ef43170f34fdc92a2ba8f94dcb976b8dfb60793fb551fb83ec622b40bbf4",
+  "date": "2026-12-07",
+  "date_real": true,
+  "title": "Nike and the Qatar Olympic Committee Announce Partnership Through 2036",
+  "link": "https://about.nike.com/en/newsroom/releases/nike-and-the-qatar-olympic-committee-announce-partnership-through-2036",
+  "summary": "Nike will equip Team Qatar athletes with innovative performance product as they prepare for the 2028 Olympic and Paralympic Games in Los Angeles, the Doha 2030 Asian Games and beyond.",
+  "category": "Atletas"
+ },
+ {
   "source": "Nike Magazine (about.nike.com)",
   "platform": "Magazine",
   "priority": 1,
@@ -54,7 +78,7 @@
   "image": "https://nmp.about.nike.com/about/prod/b810c917-778c-427f-ac6b-eff0248b41a4/nike-eybl-x-nba.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMDAwLCJoZWlnaHQiOjIwMDB9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=77d2a86492896dca3611ce0b5389584abea2dfed92b81bdb97fbb26729c3f91e",
   "date": "2026-12-02",
   "date_real": true,
-  "title": "Nike EYBL and the NBA Expand Partnership to Strengthen Youth Basketball",
+  "title": "December 02, 2026 Nike EYBL and the NBA Expand Partnership to Strengthen Youth Basketball",
   "link": "https://about.nike.com/en/newsroom/releases/nike-eybl-and-the-nba-expand-partnership-to-strengthen-youth-basketball",
   "summary": "Nike’s Elite Youth Basketball League and the NBA are deepening their collaboration to better serve the athletes, coaches, families and programs shaping where the game goes next.",
   "category": "Atletas"
@@ -66,7 +90,7 @@
   "image": "https://nmp.about.nike.com/about/prod/6673ccc0-e3df-46b7-a47b-65bd82823531/nike-gyakusou-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=340af3c1711b7f9130c009e1eff4e5c3b94d3b5cd7038639542564f667e52113",
   "date": "2026-11-25",
   "date_real": true,
-  "title": "Nike Gyakusou Returns to Challenge What Performance Running Looks Like Next",
+  "title": "November 25, 2026 Nike Gyakusou Returns to Challenge What Performance Running Looks Like Next",
   "link": "https://about.nike.com/en/newsroom/releases/nike-gyakusou-returns-to-challenge-what-performance-running-looks-like-next",
   "summary": "For 16 years, Nike Gyakusou has brought a new design language to performance running, pairing Nike innovation with Jun Takahashi’s perspective as both a designer and runner. Now, with its first collection since 2021, Gyakusou is building on that very foundation, bringing forward new ideas in perform",
   "category": "Tecnología"
