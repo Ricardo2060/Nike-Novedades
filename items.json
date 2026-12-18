@@ -3,6 +3,18 @@
   "source": "Nike News (about.nike.com)",
   "platform": "Newsroom",
   "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/b56679db-ba75-4d88-a5ab-51b9d982940b/nike-inc-fy27-q2-earnings-3000x2000.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMDAwLCJoZWlnaHQiOjIwMDB9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=51d809b8f2e98daee48f6980e1db185846039ada20efd31e2f24a74ac87482cd",
+  "date": "2026-12-17",
+  "date_real": true,
+  "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results",
+  "link": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
+  "summary": "NIKE, Inc. today reported fiscal 2027 financial results for its second quarter ended November 30, 2026.",
+  "category": "Negocio"
+ },
+ {
+  "source": "Nike News (about.nike.com)",
+  "platform": "Newsroom",
+  "priority": 1,
   "image": "https://nmp.about.nike.com/about/prod/e5d77a7d-5bdf-4271-a478-db95464df88c/nike-flag-football-janasia-wilson.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzR9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=4fb530106fe98132f3a05b7f67e0254a02192867dfa509cb49e53e29b67c2adb",
   "date": "2026-12-14",
   "date_real": true,
@@ -212,42 +224,6 @@
   "title": "2027. Formula 1 x Nike. There’s more fast out there.",
   "link": "https://www.youtube.com/shorts/TG8g38nYlTA",
   "summary": "",
-  "published": "",
-  "category": "Colaboraciones"
- },
- {
-  "source": "Nike News (about.nike.com)",
-  "platform": "Newsroom",
-  "priority": 1,
-  "image": "https://nmp.about.nike.com/about/prod/1ceb1656-fb87-4951-864c-f492edf1aabd/nike-inc-hero.jpeg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMDAwLCJoZWlnaHQiOjIwMDB9LCJyZXNpemUiOnsid2lkdGgiOjM4NDB9fX0%3D&s=04a2fa009b9da7688ba51216d3dd5e315bd8bcdc5490aa7867f5413e19350b3b",
-  "date": "2026-11-17",
-  "date_real": true,
-  "title": "November 17, 2026 NIKE, Inc. Announces Full Stride Ahead Strategy and 2031 Financial Framework at Investor Day",
-  "link": "https://about.nike.com/en/newsroom/releases/nike-inc-announces-full-stride-ahead-strategy-and-2031-financial-framework-at-investor-day",
-  "summary": "",
-  "category": "Negocio"
- },
- {
-  "source": "Nike News (about.nike.com)",
-  "platform": "Newsroom",
-  "priority": 1,
-  "image": "https://nmp.about.nike.com/about/prod/3b70652f-834f-401f-9aca-a104f2a3fb2a/nike-race-day-system-of-speed-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjoxODAwLCJoZWlnaHQiOjEyMDB9LCJyZXNpemUiOnsid2lkdGgiOjM4NDB9fX0%3D&s=85f026af2caacde1a230eaa15073de9a416729fc71016aa06971626591cc8f2a",
-  "date": "2026-11-17",
-  "date_real": true,
-  "title": "November 17, 2026 Nike Debuts a Race-Day System of Speed Designed for Every Runner",
-  "link": "https://about.nike.com/en/newsroom/releases/nike-debuts-a-race-day-system-of-speed-designed-for-every-runner",
-  "summary": "",
-  "category": "Lanzamientos"
- },
- {
-  "source": "YouTube · Nike",
-  "platform": "YouTube",
-  "priority": 2,
-  "image": "https://i2.ytimg.com/vi/1VgAtq5nmR8/hqdefault.jpg",
-  "date": "2026-11-17",
-  "title": "Kids of Immigrants Tiempo x Streetgato",
-  "link": "https://www.youtube.com/watch?v=1VgAtq5nmR8",
-  "summary": "Behind every athlete is a Family, Village and Community. The Nike x Kids of Immigrants Tiempo Maestro and Streetgato.\n\nAvailable now on @kidsofimmigrants and globally November 19th.",
   "published": "",
   "category": "Colaboraciones"
  }
