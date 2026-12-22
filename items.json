@@ -1,5 +1,17 @@
 [
  {
+  "source": "Nike Magazine (about.nike.com)",
+  "platform": "Magazine",
+  "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/91278be6-e0f1-4788-b74e-d7fa1a3635f4/2026-09-26-nike-feeling-of-speed-29239.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjE2Niwid2lkdGgiOjMyMDAsImhlaWdodCI6MTgwMH0sInJlc2l6ZSI6eyJ3aWR0aCI6OTAwfX19&s=89c3ee513ed9debb6d85ed98d97ad9ac67ce3a5eccf3f2ae1008da13d055511e",
+  "date": "2026-12-22",
+  "date_real": true,
+  "title": "What Fast Means to Cooper Lutkenhaus, High School Senior and 800-Meter Champion",
+  "link": "https://about.nike.com/en/magazine/what-speed-feels-like-to-champion-cooper-lutkenhaus",
+  "summary": "Nike athlete Cooper Lutkenhaus is wrapping up a breakout 2026 that includes a World Indoor gold and pair of U.S. championships. The best part? He’s just getting started.",
+  "category": "Atletas"
+ },
+ {
   "source": "Nike News (about.nike.com)",
   "platform": "Newsroom",
   "priority": 1,
