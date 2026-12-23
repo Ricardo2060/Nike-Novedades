@@ -1,5 +1,17 @@
 [
  {
+  "source": "Nike News (about.nike.com)",
+  "platform": "Newsroom",
+  "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/2ca65d9e-a6ce-4453-b27e-26088599eac8/jordan-brand-luka-6-rojo-1.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=1b6a4a08fe55ebdc1f4ef93b48ed7c07b746e571b64e5d4d1399e20702a58a48",
+  "date": "2026-12-23",
+  "date_real": true,
+  "title": "Move the Game in the Jordan Brand Luka 6, Built for Luka Dončić and Creative Playmakers Everywhere",
+  "link": "https://about.nike.com/en/newsroom/releases/move-the-game-in-the-jordan-brand-luka-6-built-for-luka-doncic-and-creative-playmakers-everywhere",
+  "summary": "Luka Dončić is setting a new standard this season. The Jordan Brand Luka 6 is built to help him keep raising it.",
+  "category": "Producto"
+ },
+ {
   "source": "Nike Magazine (about.nike.com)",
   "platform": "Magazine",
   "priority": 1,
