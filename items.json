@@ -1,5 +1,29 @@
 [
  {
+  "source": "Nike News (about.nike.com)",
+  "platform": "Newsroom",
+  "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/7de5b513-a141-4bdb-baaa-c06a7365b74b/nike-shai-002-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=c790c6f87eeb474e948c0a91ff135175a677cd10168f05496553f50f39bb2d19",
+  "date": "2026-12-25",
+  "date_real": true,
+  "title": "Nike and Shai Gilgeous-Alexander Debut the Shai 002, a Signature Expression of His Creative Vision",
+  "link": "https://about.nike.com/en/newsroom/releases/nike-and-shai-gilgeous-alexander-debut-the-shai-002-a-signature-expression-of-his-creative-vision",
+  "summary": "Shai Gilgeous-Alexander continues his hands-on approach to footwear design with the Nike Shai 002, bringing his own sketches, ideas and creative instincts to a street-ready silhouette that reflects his unmistakable style both on the court and away from the game.",
+  "category": "Producto"
+ },
+ {
+  "source": "Nike Magazine (about.nike.com)",
+  "platform": "Magazine",
+  "priority": 1,
+  "image": "https://nmp.about.nike.com/about/prod/997daa92-6ba8-4b8a-a622-f5ee4dba93ad/nike-sketching-w-shai-nov26-ghost-l1004959.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjE2NCwid2lkdGgiOjMyMDAsImhlaWdodCI6MTgwMH0sInJlc2l6ZSI6eyJ3aWR0aCI6OTAwfX19&s=e28e04b73bcf4f27a249ef8de8979c7064a67e5b354f4db03439deb9ad0bb3fa",
+  "date": "2026-12-25",
+  "date_real": true,
+  "title": "The Shai 002 is a basketball shoe inspired and dedicated to SGA’s Life and Personality",
+  "link": "https://about.nike.com/en/magazine/inside-the-making-of-the-shai-002",
+  "summary": "This is more than a sophomore model. The 002 is a meticulously crafted shoe that embodies the NBA champion and MVP.",
+  "category": "Atletas"
+ },
+ {
   "source": "YouTube · Nike Basketball",
   "platform": "YouTube",
   "priority": 2,
@@ -75,24 +99,24 @@
   "source": "Nike News (about.nike.com)",
   "platform": "Newsroom",
   "priority": 1,
-  "image": "https://nmp.about.nike.com/about/prod/249bc15e-15f3-4d44-8e3c-9f9957b1ff8e/nike-x-smu-1.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=444c678fc43bb9f0acfb1b2c90b2ebb93806b68450f8da97bb3bba1364bbd91d",
+  "image": "https://nmp.about.nike.com/about/prod/d97f17e2-f48b-454b-b25a-9ef3adeb06a3/nike-world-of-race-after-dark-tour-shanghai.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=e4354e538b09afae986197b1f655752b3ddc084f09cf772dc5d4a6dc1f95ac74",
   "date": "2026-12-09",
   "date_real": true,
-  "title": "December 09, 2026 Nike and SMU Extend Partnership and Launch Nike 101 Undergraduate Course",
-  "link": "https://about.nike.com/en/newsroom/releases/nike-and-smu-extend-partnership-and-launch-nike-101-undergraduate-course",
-  "summary": "As part of the five-year partnership extension, Nike and SMU are launching Nike 101, a first-of-its-kind undergraduate course that will connect classroom learning with the business of sport.",
+  "title": "December 09, 2026 Nike Expands Its World of Race Through New Partnerships and Runner Experiences",
+  "link": "https://about.nike.com/en/newsroom/releases/nike-expands-its-world-of-race-through-new-partnerships-and-runner-experiences",
+  "summary": "Nike Running is creating more opportunities to run and race, with support that helps runners reach their full potential through training, race day and recovery.",
   "category": "Colaboraciones"
  },
  {
   "source": "Nike News (about.nike.com)",
   "platform": "Newsroom",
   "priority": 1,
-  "image": "https://nmp.about.nike.com/about/prod/d97f17e2-f48b-454b-b25a-9ef3adeb06a3/nike-world-of-race-after-dark-tour-shanghai.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=e4354e538b09afae986197b1f655752b3ddc084f09cf772dc5d4a6dc1f95ac74",
+  "image": "https://nmp.about.nike.com/about/prod/249bc15e-15f3-4d44-8e3c-9f9957b1ff8e/nike-x-smu-1.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=444c678fc43bb9f0acfb1b2c90b2ebb93806b68450f8da97bb3bba1364bbd91d",
   "date": "2026-12-09",
   "date_real": true,
-  "title": "Nike Expands Its World of Race Through New Partnerships and Runner Experiences",
-  "link": "https://about.nike.com/en/newsroom/releases/nike-expands-its-world-of-race-through-new-partnerships-and-runner-experiences",
-  "summary": "Nike Running is creating more opportunities to run and race, with support that helps runners reach their full potential through training, race day and recovery.",
+  "title": "December 09, 2026 Nike and SMU Extend Partnership and Launch Nike 101 Undergraduate Course",
+  "link": "https://about.nike.com/en/newsroom/releases/nike-and-smu-extend-partnership-and-launch-nike-101-undergraduate-course",
+  "summary": "As part of the five-year partnership extension, Nike and SMU are launching Nike 101, a first-of-its-kind undergraduate course that will connect classroom learning with the business of sport.",
   "category": "Colaboraciones"
  },
  {
@@ -190,17 +214,5 @@
   "link": "https://about.nike.com/en/newsroom/releases/nike-eybl-and-the-nba-expand-partnership-to-strengthen-youth-basketball",
   "summary": "Nike’s Elite Youth Basketball League and the NBA are deepening their collaboration to better serve the athletes, coaches, families and programs shaping where the game goes next.",
   "category": "Atletas"
- },
- {
-  "source": "Nike News (about.nike.com)",
-  "platform": "Newsroom",
-  "priority": 1,
-  "image": "https://nmp.about.nike.com/about/prod/6673ccc0-e3df-46b7-a47b-65bd82823531/nike-gyakusou-hero.jpg?m=eyJlZGl0cyI6eyJqcGVnIjp7InF1YWxpdHkiOjEwMH0sIndlYnAiOnsicXVhbGl0eSI6MTAwfSwiZXh0cmFjdCI6eyJsZWZ0IjowLCJ0b3AiOjAsIndpZHRoIjozMjAwLCJoZWlnaHQiOjIxMzN9LCJyZXNpemUiOnsid2lkdGgiOjkwMH19fQ%3D%3D&s=340af3c1711b7f9130c009e1eff4e5c3b94d3b5cd7038639542564f667e52113",
-  "date": "2026-11-25",
-  "date_real": true,
-  "title": "November 25, 2026 Nike Gyakusou Returns to Challenge What Performance Running Looks Like Next",
-  "link": "https://about.nike.com/en/newsroom/releases/nike-gyakusou-returns-to-challenge-what-performance-running-looks-like-next",
-  "summary": "For 16 years, Nike Gyakusou has brought a new design language to performance running, pairing Nike innovation with Jun Takahashi’s perspective as both a designer and runner. Now, with its first collection since 2021, Gyakusou is building on that very foundation, bringing forward new ideas in perform",
-  "category": "Tecnología"
  }
 ]
